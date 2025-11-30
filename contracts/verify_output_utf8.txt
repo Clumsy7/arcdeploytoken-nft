@@ -1,0 +1,47 @@
+﻿[dotenv@17.2.3] injecting env (3) from .env -- tip: ÔÜÖ´©Å  specify custom .env file path with { path: '/custom/path/.env' }
+node.exe : [33m[WARNI
+NG] Network and explor
+er-specific api keys a
+re deprecated in favou
+r of the new Etherscan
+ v2 api. Support for v
+1 is expected to end b
+y May 31st, 2025. To m
+igrate, please specify
+ a single Etherscan.io
+ api key the apiKey co
+nfig value.[39m
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" "C:\P
+rogram Files\nodejs/no
+de_mo ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([33m[WARN   
+ ING] ...fig value    
+.[39m:String) []    ,
+ RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+[31mhardhat-verify fo
+und one or more errors
+ during the verificati
+on process:
+
+Etherscan:
+A network request fail
+ed. This is an error f
+rom the block explorer
+, not Hardhat. Error: 
+getaddrinfo ENOTFOUND 
+explorer.testnet.arc.n
+etwork
+
+[39m
